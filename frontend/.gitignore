@@ -1,0 +1,34 @@
+# Node.js (backend and frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.local
+dist/
+build/
+coverage/
+*.tgz
+
+# React/Next.js specific
+.next/
+.vite/
+.eslintcache
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Editor & IDE files
+.vscode/
+.idea/
+*.sublime-workspace
+*.swp
+
+# Python (if server-side uses Python)
+__pycache__/
+*.pyc
+
+# Miscellaneous
+logs/
+*.log
